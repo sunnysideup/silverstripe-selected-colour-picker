@@ -13,7 +13,7 @@ Here is how to add a colour to a DataObject:
 
 ```
 
-### Settings in yml:
+### Settings in yml
 
 ```yml
 Sunnysideup\SelectedColourPicker\Model\Fields\DBColour:
