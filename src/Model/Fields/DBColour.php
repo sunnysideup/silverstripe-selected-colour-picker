@@ -121,9 +121,7 @@ class DBColour extends Color
      */
     public static function get_dropdown_field(string $name, ?string $title = '', ?bool $isBackgroundColour = null)
     {
-        if (null === $isBackgroundColour) {
-            $isBackgroundColour = static::IS_BG_COLOUR;
-        }
+        $isBackgroundColour ??= static::IS_BG_COLOUR;
 
         $className = Config::inst()->get(static::class, 'colour_picker_field_class_name');
 
@@ -139,9 +137,7 @@ class DBColour extends Color
 
     public static function get_colours_for_dropdown(?bool $isBackgroundColour = null): ?array
     {
-        if (null === $isBackgroundColour) {
-            $isBackgroundColour = static::IS_BG_COLOUR;
-        }
+        $isBackgroundColour ??= static::IS_BG_COLOUR;
 
         $colours = static::my_colours();
         if ($colours !== []) {

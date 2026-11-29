@@ -3,7 +3,6 @@
 namespace Sunnysideup\SelectedColourPicker\Forms;
 
 use SilverStripe\Forms\DropdownField;
-use SilverStripe\Forms\Validator;
 use SilverStripe\ORM\FieldType\DBField;
 use Sunnysideup\SelectedColourPicker\ViewableData\SelectedColourPickerFormFieldSwatches;
 
@@ -30,7 +29,7 @@ class SelectedColourPickerFormFieldDropdown extends DropdownField
     /**
      * Validate this field.
      *
-     * @param Validator $validator
+     * @param \SilverStripe\Forms\Validation\Validator $validator
      *
      * @return bool
      */

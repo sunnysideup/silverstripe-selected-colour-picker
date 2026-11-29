@@ -2,11 +2,10 @@
 
 namespace Sunnysideup\SelectedColourPicker\Forms;
 
+use SilverStripe\Model\List\ArrayList;
+use SilverStripe\Model\ArrayData;
 use SilverStripe\Forms\TextField;
-use SilverStripe\Forms\Validator;
-use SilverStripe\ORM\ArrayList;
 use SilverStripe\ORM\FieldType\DBField;
-use SilverStripe\View\ArrayData;
 use Sunnysideup\SelectedColourPicker\ViewableData\SelectedColourPickerFormFieldSwatches;
 
 class SelectedColourPickerFormField extends TextField
@@ -43,7 +42,7 @@ class SelectedColourPickerFormField extends TextField
     /**
      * Validate this field.
      *
-     * @param Validator $validator
+     * @param \SilverStripe\Forms\Validation\Validator $validator
      */
     public function validate($validator): bool
     {

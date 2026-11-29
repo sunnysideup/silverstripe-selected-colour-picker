@@ -2,14 +2,14 @@
 
 namespace Sunnysideup\SelectedColourPicker\ViewableData;
 
+use SilverStripe\Model\ModelData;
 use Exception;
 use SilverStripe\Core\Convert;
 use SilverStripe\Forms\LiteralField;
 use SilverStripe\ORM\FieldType\DBField;
-use SilverStripe\View\ViewableData;
 use Sunnysideup\SelectedColourPicker\Model\Fields\DBColour;
 
-class SelectedColourPickerFormFieldSwatches extends ViewableData
+class SelectedColourPickerFormFieldSwatches extends ModelData
 {
     public static function get_swatches_field(string $name, ?string $value, array $colours, bool $isBackgroundColour): LiteralField
     {
