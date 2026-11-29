@@ -108,6 +108,7 @@ class SelectedColourPickerFormFieldSwatches extends ModelData
         // Dark backgrounds => white text
         return $brightness > 128 ? '#000000' : '#ffffff';
     }
+
     protected static function get_swatches_field_inner(string $value, array $colours, bool $isBackgroundColour): array
     {
         $value = DBColour::check_colour($value, $isBackgroundColour);
