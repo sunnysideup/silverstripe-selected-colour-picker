@@ -215,7 +215,7 @@ class DBColour extends Color
             return 'transparent';
         }
 
-        if (! strpos((string) $colour, '#')) {
+        if (! str_contains((string) $colour, '#')) {
             $colour = '#' . $colour;
         }
 
