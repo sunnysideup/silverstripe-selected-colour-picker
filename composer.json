@@ -15,8 +15,7 @@
   ],
   "type": "silverstripe-vendormodule",
   "require": {
-    "php": "^8.3",
-    "silverstripe/framework": "^6.0",
+    "silverstripe/framework": "^6.3.10",
     "bimthebam/silverstripe-native-color-input": "^1.1",
     "tractorcow/silverstripe-colorpicker": "dev-master",
     "fromholdio/silverstripe-colorpalette": "^4"
