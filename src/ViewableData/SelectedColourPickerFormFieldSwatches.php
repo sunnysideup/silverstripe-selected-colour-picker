@@ -36,9 +36,9 @@ class SelectedColourPickerFormFieldSwatches extends ModelData
         $js = Convert::raw2att('document.querySelector("#' . $id . '").style.display="block";');
 
         return '
-            <div class="field ' . $name . '-class">
+            <div class="field ' . Convert::raw2att($name) . '-class">
                 <p>
-                    Current Value: ' . ($colours[$value] ?? $value) . ', ' . $value . '
+                    Current Value: ' . Convert::raw2xml((string) ($colours[$value] ?? $value)) . ', ' . Convert::raw2xml((string) $value) . '
                     <a onclick="' . $js . '" style="cursor: pointer;"><u>show available colours</u></a>
                 </p>
                 <div style="display: none" id="' . $id . '">' . implode('', $options) . '<hr style="clear: both; " /></div>
@@ -133,7 +133,7 @@ class SelectedColourPickerFormFieldSwatches extends ModelData
                     onMouseOut="this.style.borderRadius=\'30px\'"
                 >
                     <span style=" display: block; padding: 5px 15px; text-align: center; ' . $styleA . '">
-                        ' . $name . ' (' . $colour . ')
+                        ' . Convert::raw2xml((string) $name) . ' (' . Convert::raw2xml((string) $colour) . ')
                     </span>
                 </div>
                 ';
